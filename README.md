@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Farhan 👋
 
-<!--
-**FarhanAktherR/FarhanAktherR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BS Mathematics and Scientific Computing student at IIT Kanpur.
+I build apps and explore the maths behind computing — optimization,
+probability, and scientific computing.
 
-Here are some ideas to get you started:
+## What I'm working on
+- DSA practice in C++ — [AlgoQuest](https://github.com/FarhanAktherR/Farhan-Akther-R_240389)
+- ACA summer projects: web development, DSA, and R
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools I use
+C++ · Dart · R · MATLAB · FlutterFlow · Supabase · LaTeX
+
+## Beyond code
+Roller skating (organised Skating Workshop 2026 at IITK),
+guitar, and music production.
